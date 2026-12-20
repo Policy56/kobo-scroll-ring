@@ -1,0 +1,11 @@
+# J06 "TikTok" scroll ring.
+# It pretends to be an Apple keyboard but only sends touch-screen gestures,
+# so it needs the SWIPE lines of kobo-scroll-ring.
+#
+#   Down button, or a swipe to the left  -> next page
+#   Up button, or a swipe to the right   -> previous page
+#   OK button sends a TAP, unused here: add "nextPage SWIPE TAP" to use it.
+nextPage SWIPE LEFT
+prevPage SWIPE RIGHT
+nextPage SWIPE UP
+prevPage SWIPE DOWN
