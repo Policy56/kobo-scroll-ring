@@ -1,0 +1,197 @@
+{
+ "device": {
+  "name": "J06",
+  "vid": "0x05AC",
+  "pid": "0x022C",
+  "report": "Digitizer, report ID 1: byte 1 = In Range (bit 1) + Tip Switch (bit 0), bytes 2-3 = X, bytes 4-5 = Y (little endian, 0..1000)"
+ },
+ "about": "HID input reports captured on Windows from a J06 scroll ring (Bluetooth address removed). test/make_events.py turns them into the Linux events the Kobo kernel produces.",
+ "gestures": [
+  {
+   "expect": "LEFT",
+   "action": "swipe gesture recorded as 'next page'",
+   "reports": [
+    "01 03 90 01 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 64 00 90 01",
+    "01 00 64 00 90 01"
+   ]
+  },
+  {
+   "expect": "LEFT",
+   "action": "swipe gesture recorded as 'next page'",
+   "reports": [
+    "01 03 90 01 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 64 00 90 01",
+    "01 00 64 00 90 01"
+   ]
+  },
+  {
+   "expect": "LEFT",
+   "action": "swipe gesture recorded as 'next page'",
+   "reports": [
+    "01 03 90 01 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 64 00 90 01",
+    "01 00 64 00 90 01"
+   ]
+  },
+  {
+   "expect": "LEFT",
+   "action": "swipe gesture recorded as 'next page'",
+   "reports": [
+    "01 03 90 01 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 64 00 90 01",
+    "01 00 64 00 90 01"
+   ]
+  },
+  {
+   "expect": "LEFT",
+   "action": "swipe gesture recorded as 'next page'",
+   "reports": [
+    "01 03 90 01 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 64 00 90 01",
+    "01 00 64 00 90 01"
+   ]
+  },
+  {
+   "expect": "RIGHT",
+   "action": "swipe gesture recorded as 'previous page'",
+   "reports": [
+    "01 03 c8 00 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 90 01 90 01",
+    "01 00 90 01 90 01"
+   ]
+  },
+  {
+   "expect": "RIGHT",
+   "action": "swipe gesture recorded as 'previous page'",
+   "reports": [
+    "01 03 c8 00 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 90 01 90 01",
+    "01 00 90 01 90 01"
+   ]
+  },
+  {
+   "expect": "RIGHT",
+   "action": "swipe gesture recorded as 'previous page'",
+   "reports": [
+    "01 03 c8 00 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 90 01 90 01",
+    "01 00 90 01 90 01"
+   ]
+  },
+  {
+   "expect": "RIGHT",
+   "action": "swipe gesture recorded as 'previous page'",
+   "reports": [
+    "01 03 c8 00 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 90 01 90 01",
+    "01 00 90 01 90 01"
+   ]
+  },
+  {
+   "expect": "RIGHT",
+   "action": "swipe gesture recorded as 'previous page'",
+   "reports": [
+    "01 03 c8 00 90 01",
+    "01 03 c8 00 90 01",
+    "01 03 2c 01 90 01",
+    "01 03 90 01 90 01",
+    "01 00 90 01 90 01"
+   ]
+  },
+  {
+   "expect": "DOWN",
+   "action": "Up button",
+   "reports": [
+    "01 03 68 01 c8 00",
+    "01 03 54 01 2c 01",
+    "01 03 68 01 90 01",
+    "01 03 54 01 f4 01",
+    "01 03 68 01 58 02",
+    "01 03 54 01 bc 02",
+    "01 03 5e 01 84 03",
+    "01 00 5e 01 e7 03",
+    "01 00 5e 01 e7 03"
+   ]
+  },
+  {
+   "expect": "UP",
+   "action": "Down button",
+   "reports": [
+    "01 03 68 01 20 03",
+    "01 03 54 01 bc 02",
+    "01 03 68 01 58 02",
+    "01 03 54 01 f4 01",
+    "01 03 68 01 90 01",
+    "01 03 54 01 2c 01",
+    "01 03 5e 01 64 00",
+    "01 00 5e 01 00 00",
+    "01 00 5e 01 00 00"
+   ]
+  },
+  {
+   "expect": "TAP",
+   "action": "OK button",
+   "reports": [
+    "01 03 5e 01 c2 01",
+    "01 00 84 01 00 00"
+   ]
+  },
+  {
+   "expect": "DOWN",
+   "action": "Up button",
+   "reports": [
+    "01 03 68 01 c8 00",
+    "01 03 54 01 2c 01",
+    "01 03 68 01 90 01",
+    "01 03 54 01 f4 01",
+    "01 03 68 01 58 02",
+    "01 03 54 01 bc 02",
+    "01 03 5e 01 84 03",
+    "01 00 5e 01 e7 03",
+    "01 00 5e 01 e7 03"
+   ]
+  },
+  {
+   "expect": "UP",
+   "action": "Down button",
+   "reports": [
+    "01 03 68 01 20 03",
+    "01 03 54 01 bc 02",
+    "01 03 68 01 58 02",
+    "01 03 54 01 f4 01",
+    "01 03 68 01 90 01",
+    "01 03 54 01 2c 01",
+    "01 03 5e 01 64 00",
+    "01 00 5e 01 00 00",
+    "01 00 5e 01 00 00"
+   ]
+  },
+  {
+   "expect": "TAP",
+   "action": "OK button",
+   "reports": [
+    "01 03 5e 01 c2 01",
+    "01 00 84 01 00 00"
+   ]
+  }
+ ]
+}
