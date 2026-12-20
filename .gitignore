@@ -12,3 +12,14 @@ compile_commands.json
 *.moc
 *.o
 src/eventcodes_init.h
+
+# build output and generated test files
+dist/
+src/compat/
+test/events_*.txt
+test/swipe_extract.h
+
+# Python, and the output folder of tools/ring_sniffer.py
+__pycache__/
+*.pyc
+sortie/
